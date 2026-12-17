@@ -1,6 +1,6 @@
 # LookAlike
 
-LookAlike adalah sistem rekomendasi pakaian berbasis gambar. Pengguna mengunggah foto pakaian, lalu sistem mencarikan produk lain yang tampilannya mirip. Fitur visual setiap gambar diekstrak dengan model deep learning EfficientNet-B0. Kemiripan antar-produk dihitung dengan cosine similarity. Kemudian jika terdapat kriteria preferensi bahan pakaian dan harga maka diurutkan ulang dengan metode SAW (Simple Additive Weighting).
+LookAlike adalah sistem rekomendasi pakaian berbasis gambar. Pengguna mengunggah foto pakaian, lalu sistem mencarikan produk lain yang memiliki kemiripan visual. Fitur visual setiap gambar diekstrak dengan model deep learning EfficientNet-B0. Kemiripan antar-produk dihitung dengan cosine similarity. Kemudian jika terdapat kriteria preferensi bahan pakaian dan harga maka diurutkan ulang dengan metode SAW (Simple Additive Weighting).
 
 Aplikasinya dibangun dengan Next.js + Mantine untuk frontend, FastAPI untuk backend, dan PostgreSQL + pgvector untuk menyimpan serta mencari vektor fitur gambar.
 
